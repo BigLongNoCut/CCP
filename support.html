@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support – Car Crush Parking</title>
+<meta name="description" content="Support for the mobile game Car Crush Parking.">
+<style>
+*{box-sizing:border-box}html{color-scheme:dark}body{margin:0;background:#14161b;color:#d6d4cc;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:44rem;margin:0 auto;padding:28px 20px 72px}header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:28px}
+header b{font-size:18px;color:#f3f1ea}nav{display:flex;gap:6px}nav button{font:inherit;font-weight:600;font-size:15px;min-height:44px;padding:0 16px;border:0;border-radius:9px;background:#262a33;color:#a9aeb8;cursor:pointer}nav button[aria-pressed=true]{background:#f3f1ea;color:#16181d}
+button:focus-visible,a:focus-visible{outline:3px solid #ffd84a;outline-offset:2px}h1{font-size:34px;line-height:1.15;color:#f3f1ea;margin:0 0 8px;text-wrap:balance}h2{font-size:21px;line-height:1.3;color:#f3f1ea;margin:34px 0 8px}
+p,ul{margin:0 0 12px}ul{padding-left:22px}li{margin-bottom:6px}a{color:#ffd84a}.when{color:#a9aeb8}.mail{display:inline-block;background:#f0481e;color:#fff;font-weight:700;text-decoration:none;border-radius:10px;padding:12px 20px;margin:6px 0 12px;overflow-wrap:anywhere}footer{margin-top:44px;padding-top:18px;border-top:1px solid #363b45;color:#a9aeb8;font-size:15px}[hidden]{display:none}
+</style>
+</head>
+<body>
+<main>
+<header><b>Car Crush Parking</b><nav aria-label="Language"><button type="button" data-l="en" aria-pressed="true">English</button><button type="button" data-l="ru" aria-pressed="false">Русский</button></nav></header>
+<article lang="en" data-title="Support – Car Crush Parking">
+<h1>Support</h1>
+<p>Found a bug or have a question about Car Crush Parking? Write to us:</p>
+<p><a class="mail" href="mailto:allstarssup@mail.ru?subject=Car%20Crush%20Parking">allstarssup@mail.ru</a></p>
+<p>Please include your phone model, system version and what happened. A screenshot or a screen recording helps a lot.</p>
+<h2>How do I start or stop the engine?</h2>
+<p>Stop the car, then tap the round power button next to the speedometer to switch the engine off. A “Start engine” button appears in its place.</p>
+<h2>My car won’t start in the garage</h2>
+<p>It’s too badly damaged. It repairs itself over time, up to 20 minutes, or instantly with a repair kit.</p>
+<h2>How does renting work?</h2>
+<p>Open the Showroom, pick any car and watch a video. The car is yours for one free ride on the highway. You can rent once every 5 minutes.</p>
+<h2>A reward video doesn’t load</h2>
+<p>Check your connection and try again in a minute: sometimes there is no ad available. The reward is given only if the video plays to the end.</p>
+<h2>How do I change the language?</h2>
+<p>Garage → gear icon → Language. The game is available in English and Russian.</p>
+<h2>I deleted the game and lost my progress</h2>
+<p>Progress is stored only on your device, so we can’t restore it. It may come back if your device had a backup.</p>
+<footer>Developer: Nikita Moroz · <a href="privacy.html" data-page="privacy.html">Privacy Policy</a></footer>
+</article>
+<article lang="ru" data-title="Поддержка – Car Crush Parking">
+<h1>Поддержка</h1>
+<p>Нашли ошибку или есть вопрос о Car Crush Parking? Напишите нам:</p>
+<p><a class="mail" href="mailto:allstarssup@mail.ru?subject=Car%20Crush%20Parking">allstarssup@mail.ru</a></p>
+<p>Укажите модель телефона, версию системы и что произошло. Скриншот или запись экрана очень помогут.</p>
+<h2>Как заглушить и завести мотор?</h2>
+<p>Остановитесь и нажмите круглую кнопку питания рядом со спидометром: мотор заглохнет. Вместо неё появится кнопка «Завести мотор».</p>
+<h2>Машина в гараже не заводится</h2>
+<p>Она слишком сильно разбита. Машина чинится сама, это занимает до 20 минут, или сразу, если использовать ремкомплект.</p>
+<h2>Как работает аренда?</h2>
+<p>Откройте автосалон, выберите любую машину и посмотрите ролик. Машина ваша на один свободный заезд по трассе. Брать машину в аренду можно раз в 5 минут.</p>
+<h2>Ролик за награду не загружается</h2>
+<p>Проверьте связь и попробуйте через минуту: иногда подходящей рекламы нет. Награду дают, только если ролик досмотрен до конца.</p>
+<h2>Как сменить язык?</h2>
+<p>Гараж → шестерёнка → «Язык». Есть русский и английский.</p>
+<h2>Я удалил игру, и прогресс пропал</h2>
+<p>Прогресс хранится только на вашем устройстве, поэтому восстановить его мы не можем. Он может вернуться, если на устройстве была резервная копия.</p>
+<footer>Разработчик: Nikita Moroz · <a href="privacy.html" data-page="privacy.html">Политика конфиденциальности</a></footer>
+</article>
+</main>
+<script>
+const show=l=>{document.documentElement.lang=l;document.querySelectorAll('article').forEach(a=>a.hidden=a.lang!==l);document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));document.title=document.querySelector('article:not([hidden])').dataset.title;document.querySelectorAll('a[data-page]').forEach(a=>a.href=a.dataset.page+'?lang='+l)};
+const q=new URLSearchParams(location.search).get('lang');show(q==='ru'||q==='en'?q:/^(ru|be|kk|ky|uz|tg)/i.test(navigator.language)?'ru':'en');document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>show(b.dataset.l));
+</script>
+</body>
+</html>
